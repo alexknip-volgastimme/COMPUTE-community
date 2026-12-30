@@ -1,6 +1,6 @@
 {
   "id": "0x60000000",
-  "version": 1,
+  "version": 2,
   "name": "TEST TRIM",
   "developer": "Studio Δ",
   "category": "FX",
@@ -12,6 +12,6 @@
   "latency_frames": 0,
   "state_bytes": 16,
   "parameters": [
-    {"name": "LEVEL", "min": 0, "max": 100, "step": 1, "default": 75, "bits": 7}
+    {"name": "LEVEL", "min": 0, "max": 100, "step": 1, "default": 80, "bits": 7}
   ]
 }

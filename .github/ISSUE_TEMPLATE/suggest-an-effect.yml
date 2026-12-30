@@ -1,0 +1,21 @@
+name: Suggest an effect
+description: Describe an effect you would like to use on COMPUTE.
+title: "[Suggestion] "
+body:
+  - type: textarea
+    id: sound
+    attributes:
+      label: What should it sound like?
+      description: Explain the musical use, dynamics and signal path.
+    validations:
+      required: true
+  - type: textarea
+    id: controls
+    attributes:
+      label: Which controls matter most?
+      description: Include defaults and useful ranges if known.
+  - type: input
+    id: reference
+    attributes:
+      label: Public reference or documentation
+      description: Link to a project page. Please do not attach binaries.

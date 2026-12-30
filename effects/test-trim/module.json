@@ -1,0 +1,17 @@
+{
+  "id": "0x60000000",
+  "version": 1,
+  "name": "TEST TRIM",
+  "developer": "Studio Δ",
+  "category": "FX",
+  "description": "A stereo level control for testing the library.",
+  "project": "https://github.com/alexknip-volgastimme/COMPUTE-community",
+  "license": "GPL-3.0-only",
+  "abi_minor": 5,
+  "audio_headroom": true,
+  "latency_frames": 0,
+  "state_bytes": 16,
+  "parameters": [
+    {"name": "LEVEL", "min": 0, "max": 100, "step": 1, "default": 75, "bits": 7}
+  ]
+}

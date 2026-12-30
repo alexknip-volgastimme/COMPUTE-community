@@ -1,6 +1,12 @@
 {
   "format": 1,
   "entries": [
-    {"id": "0x60000000", "slug": "test-trim", "status": "reserved", "version": 0}
+    {
+      "id": "0x60000000",
+      "slug": "test-trim",
+      "status": "active",
+      "version": 1,
+      "addedAt": "2026-01-01T00:00:00Z"
+    }
   ]
 }

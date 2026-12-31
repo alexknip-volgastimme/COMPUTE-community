@@ -1,0 +1,21 @@
+{
+  "id": "0x60000002",
+  "version": 1,
+  "name": "NATURAL OVERDRIVE",
+  "lcd_name": "NATURAL OD",
+  "developer": "Alex Knip",
+  "category": "DRV",
+  "description": "Touch-sensitive overdrive inspired by the Nobels ODR-1 with the full bass response. SPECTRUM reshapes the low mids, presence and high end together. DRY MIX adds the original stereo signal independently of VOLUME.",
+  "project": "https://github.com/alexknip-volgastimme/COMPUTE-community/tree/main/effects/natural-overdrive",
+  "license": "GPL-3.0-only",
+  "audio_headroom": true,
+  "abi_minor": 5,
+  "latency_frames": 0,
+  "state_bytes": 172,
+  "parameters": [
+    {"name": "DRIVE",    "bits": 8, "min": 0, "max": 100, "step": 1, "default": 50},
+    {"name": "SPECTRUM", "bits": 8, "min": 0, "max": 100, "step": 1, "default": 50},
+    {"name": "VOLUME",   "bits": 8, "min": 0, "max": 100, "step": 1, "default": 50},
+    {"name": "DRY MIX",  "bits": 8, "min": 0, "max": 100, "step": 1, "default": 0}
+  ]
+}

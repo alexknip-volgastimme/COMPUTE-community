@@ -2,6 +2,7 @@
   "format": 1,
   "entries": [
     {"id": "0x60000000", "slug": "test-trim", "status": "reserved", "version": 0},
-    {"id": "0x60000001", "slug": "framesynth", "status": "active", "version": 3, "addedAt": "2026-12-31T00:00:00Z"}
+    {"id": "0x60000001", "slug": "framesynth", "status": "active", "version": 3, "addedAt": "2026-12-31T00:00:00Z"},
+    {"id": "0x60000002", "slug": "natural-overdrive", "status": "active", "version": 1, "addedAt": "2026-12-31T11:54:57Z"}
   ]
 }

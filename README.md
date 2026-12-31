@@ -1,14 +1,11 @@
 # COMPUTE Community Library α
 
-Independent developers can submit LLFX effects for COMPUTE here. Community
-effects may be experimental. The first contribution is
-[FRAMESYNTH v3](effects/framesynth) by Alex Knip, a stereo looper that follows
-the pitch of your instrument.
+[Browse Community Library α](https://alexknip-volgastimme.github.io/compute-blackbox/editor.html?source=community#library) to try native effects built by independent developers for the M-VAVE Black Box running COMPUTE. You can install each effect separately and keep your firmware in place. Community effects may be experimental.
 
 ## Play an effect
 
 In [Sound Editor](https://alexknip-volgastimme.github.io/compute-blackbox/editor.html#library),
-open **Library → Community α** when the Alpha catalog is live. Official opens
+choose **Library → Community α**. Official opens
 by default. Search by effect, category or developer. Open **Details** for memory
 use and the developer's project. Connect a compatible pedal over USB or use
 Bluetooth with library writes enabled. Choose **Install**, then **Add** to place

@@ -1,4 +1,4 @@
-# OP AMP MUFF v2
+# OP AMP MUFF v3
 
 By Alex Knip. The effect and its source are licensed under
 [GPL-3.0-only](../../LICENSE). Follow the [build instructions](../../CONTRIBUTING.md)
@@ -22,3 +22,8 @@ Community ID `0x60000003` is separate from the archived experimental
 original controls by hand. The new SUSTAIN and VOLUME curves change their
 response. TONE BYPASS defaults to OFF. DRY MIX adds the stereo input after
 the wet volume control, with unity at 100 and double amplitude at 200.
+
+Version 3 defaults to SUSTAIN 70, TONE 30 and VOLUME 50. At that setting,
+the wet output was matched to the midpoint in measured loudness between
+COMPUTE HEAVY METAL and VINTAGE DISTORTION with both LEVEL controls at 50.
+The volume curve retains the full wet output of v2 at 100.

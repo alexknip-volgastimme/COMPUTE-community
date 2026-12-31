@@ -118,8 +118,9 @@ INLINE void configure(Muff *s, const uint8_t *p, unsigned frames, Knobs *target)
     target->tone = -.25f + 1.25f * t + 1.03f * positive(t - .2f)
         - .64f * positive(t - .3f) + .45f * positive(t - .4f)
         - .39f * positive(t - .5f) + .59f * positive(t - .6f) - .69f * positive(t - .7f);
-    // VOLUME 50 matches MUFF PRO at its default. 60 gives unity at V-6.
-    target->volume = v * (2.f - .55555556f * v);
+    // At 70 sustain and 30 tone, VOLUME 50 is midway in loudness between
+    // HEAVY METAL and VINTAGE DISTORTION at LEVEL 50. Retain v2's full output.
+    target->volume = v * (.55555556f + .88888889f * v);
     target->bypass = p[6];
     target->dry = .01f * p[7];
     if (s->key == key) return;

@@ -1,6 +1,6 @@
 {
   "id": "0x60000003",
-  "version": 2,
+  "version": 3,
   "name": "OP AMP MUFF",
   "developer": "Alex Knip",
   "category": "DRV",
@@ -13,8 +13,8 @@
   "state_bytes": 112,
   "latency_frames": 0,
   "parameters": [
-    {"name":"SUSTAIN", "bits":16, "min":0, "max":100, "default":50, "step":1},
-    {"name":"TONE", "bits":16, "min":0, "max":100, "default":50, "step":1},
+    {"name":"SUSTAIN", "bits":16, "min":0, "max":100, "default":70, "step":1},
+    {"name":"TONE", "bits":16, "min":0, "max":100, "default":30, "step":1},
     {"name":"VOLUME", "bits":16, "min":0, "max":100, "default":50, "step":1},
     {"name":"TONE BYPASS", "bits":8, "min":0, "max":1, "default":0, "step":1, "choices":["OFF","ON"]},
     {"name":"DRY MIX", "bits":8, "min":0, "max":200, "default":0, "step":1}

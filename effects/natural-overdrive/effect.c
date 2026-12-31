@@ -41,7 +41,7 @@ INLINE float drive_gain(float t)
     return cubic(t-3.f, -1.98431908f, -4.38592877f, 33.1908648f, 58.705582f);
 }
 
-static __attribute__((noinline)) void configure(Controls *c, float drive, float spectrum)
+INLINE void configure(Controls *c, float drive, float spectrum)
 {
     float g = drive_gain(drive*.04f);
     c->gain = g;
@@ -150,7 +150,6 @@ void llfx_process(void *state, const uint8_t *p, int32_t *pcm, unsigned frames)
         // A slewing control takes one step per eight frames at either DMA.
         unsigned block = frames > 8 ? 8 : frames;
         frames -= block;
-        unsigned wet_only = s->dry.phase==1 && s->dry.gain==0.f;
         for (unsigned i=0; i<block; ++i, pcm+=2) {
             // Causal 2x interpolation and decimation, no look-ahead or dry delay.
             float x = llfx_pcm_to_volts(llfx_mono(pcm))*c->input;
@@ -163,13 +162,13 @@ void llfx_process(void *state, const uint8_t *p, int32_t *pcm, unsigned frames)
             }
             float y = spectrum_out(z,c,full+.249369429f*(half-full));
             int32_t wet = llfx_volts_to_pcm((y*c->makeup)*llfx_volume_tick(&s->wet));
-            if (wet_only) {
+            float dry = llfx_volume_tick(&s->dry);
+            if (dry == 0.f) {
                 pcm[0] = pcm[1] = wet;
-            } else {
-                float dry = llfx_volume_tick(&s->dry);
-                pcm[0] = llfx_audio_sample(wet+dry*pcm[0]);
-                pcm[1] = llfx_audio_sample(wet+dry*pcm[1]);
+                continue;
             }
+            pcm[0] = llfx_audio_sample(wet+dry*pcm[0]);
+            pcm[1] = llfx_audio_sample(wet+dry*pcm[1]);
         }
     }
 }

@@ -1,0 +1,22 @@
+{
+  "id": "0x60000003",
+  "version": 2,
+  "name": "OP AMP MUFF",
+  "developer": "Alex Knip",
+  "category": "DRV",
+  "description": "Op-amp fuzz with asymmetric saturation and a scooped tone control. Switch TONE BYPASS on for a fuller midrange. DRY MIX adds the original stereo input independently of VOLUME.",
+  "project": "https://github.com/alexknip-volgastimme/COMPUTE-community/tree/main/effects/op-amp-muff",
+  "license": "GPL-3.0-only",
+  "abi_minor": 4,
+  "sample_rate": 48000,
+  "audio_headroom": true,
+  "state_bytes": 112,
+  "latency_frames": 0,
+  "parameters": [
+    {"name":"SUSTAIN", "bits":16, "min":0, "max":100, "default":50, "step":1},
+    {"name":"TONE", "bits":16, "min":0, "max":100, "default":50, "step":1},
+    {"name":"VOLUME", "bits":16, "min":0, "max":100, "default":50, "step":1},
+    {"name":"TONE BYPASS", "bits":8, "min":0, "max":1, "default":0, "step":1, "choices":["OFF","ON"]},
+    {"name":"DRY MIX", "bits":8, "min":0, "max":200, "default":0, "step":1}
+  ]
+}

@@ -86,9 +86,11 @@ def exercise(browser, mode, width):
 
     if release:
         button.click()
-        row = rows.locator(".package-row").filter(has_text="FRAMESYNTH")
-        expect(rows.locator("h3")).to_have_text("SFX")
-        expect(count).to_have_text("1 effect")
+        total = len(json.loads((V1 / "modules/catalog.json").read_bytes())["modules"])
+        expect(count).to_have_text(f"{total} effect" if total == 1 else f"{total} effects")
+        expect(rows.locator(".package-row")).to_have_count(total)
+        sfx = rows.locator("section").filter(has=page.get_by_role("heading", name="SFX", exact=True))
+        row = sfx.locator(".package-row").filter(has=page.get_by_text("FRAMESYNTH", exact=True))
         expect(submit).to_be_visible()
         expect(guide).to_be_hidden()
         row.locator("summary").click()

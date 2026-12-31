@@ -17,7 +17,7 @@ The offline reference was OutmodedElectronics'
 on TONE3000, provided under the T3K license. No captures, weights or
 recordings are included. The effect runs entirely in native DSP.
 
-Community ID `0x60000002` is separate from the archived experimental
+Community ID `0x60000003` is separate from the archived experimental
 `0x4f504d46`. To transfer settings, add the new effect and set the three
 original controls by hand. The new SUSTAIN and VOLUME curves change their
 response. TONE BYPASS defaults to OFF. DRY MIX adds the stereo input after

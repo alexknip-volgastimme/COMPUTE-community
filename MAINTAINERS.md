@@ -42,6 +42,7 @@ SHA-256, registry, matching source and license. Never install an author binary.
 Use Python 3.12+, Rust/Cargo, Node 22+, Docker, Chromium and Python Playwright.
 Install the pinned JieLi toolchain as in [the guide](CONTRIBUTING.md). Use a
 second current official checkout for the inventory and the editor under test.
+Use the pinned revision for ../compute-blackbox and set JIELI_TOOLCHAIN.
 Run from this checkout.
 
 ```sh
@@ -51,26 +52,32 @@ python3 tests/rehearsal.py ../compute-blackbox ../official ../official/web
 
 The test creates temporary Git branches and merge commits for both versions,
 runs the production builder and serves its output to Chromium. It simulates a
-damaged directory entry for Repair. It tests the hidden flag, both viewports,
-retirement and rejection of an offered LLFX. It never writes to GitHub.
+damaged directory entry for Repair. It tests both sources and viewports,
+empty and unreachable catalogs, retirement, retaining installed copies and
+rejection of an offered LLFX. It never writes to GitHub.
 For a release rehearsal on main use the Actions dispatch with an empty SHA.
 
-## COMPUTE 1.0 only
+To check a locally generated FRAMESYNTH launch site in the virtual pedal,
+run `python3 tests/editor.py ../official/web /path/to/site`. Set
+`COMMUNITY_SCREENSHOTS` to an output directory for optional screenshots.
 
-Keep the publication variable unset and Pages disabled during preparation.
-At launch configure GitHub Pages with GitHub Actions as its source and the
-`github-pages` environment for main only. Require a release reviewer.
+## Community Alpha publication
+
+This release is independent of firmware releases. Configure GitHub Pages with GitHub Actions as its source and the
+`github-pages` environment for main only. Set the owner as a required deployment reviewer.
+For a solo owner who runs the workflow, allow the initiator to approve it.
 Confirm the pinned public SDK revision and the catalog URL expected by
 Sound Editor. Enable the `COMMUNITY_PUBLICATION` repository variable with the
 value `enabled` only after release approval.
 
-1. Review the exact main revision, PR checks and rights. Run **Review and
+1. Review the submission, PR checks and rights. Merge the reviewed source only.
+   Check the resulting full main revision. Confirm test-trim remains reserved. Run **Review and
    release LLFX** manually on main, entering that full SHA in **approve**.
 2. Inspect the new build and approve the protected environment. Only the
    deploy job receives Pages permissions. It never checks out source or runs
    submitted code. PRs and ordinary pushes cannot publish.
 3. Verify the deployed `modules/catalog.json`, cross-origin reads, each hash,
-   downloadable sources and license. Enable the separate Sound Editor build
-   flag only as part of the coordinated launch. For rollback, dispatch a new
+   downloadable sources and license. Check the listing in Sound Editor on both
+   desktop and mobile. For rollback, dispatch a new
    reviewed revision that retires the affected entry or fixes it with a
    higher version. Never recycle IDs.

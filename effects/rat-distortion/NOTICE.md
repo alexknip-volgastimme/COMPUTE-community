@@ -4,7 +4,7 @@ By Alex Knip. This native 48 kHz effect is licensed under
 [GPL-3.0-only](../../LICENSE). Follow the [build guide](../../CONTRIBUTING.md)
 with the directory name `rat-distortion`.
 
-Start with DISTORTION, FILTER and LEVEL at 50. Lower DISTORTION to keep
+Start with DISTORTION 50, FILTER 60 and LEVEL 50. Lower DISTORTION to keep
 more of the picking attack or raise it for sustained, fuzz-like clipping.
 Turn FILTER clockwise for a darker sound. LEVEL sets the mono effect
 volume. DRY MIX adds the original stereo input at unity at 100 and twice
@@ -12,8 +12,12 @@ unity at 200. It starts at zero.
 
 The model uses a compensated LM308 gain stage, a pair of silicon clipping
 diodes, the passive filter and a source follower. The nonlinear stages
-run at 192 kHz. Community ID `0x60000004` is separate from the test build.
-Add the Community effect to your chain and copy the four settings by hand.
+run at 192 kHz.
+
+Version 2 changes only the initial FILTER value from 50 to 60. Existing
+presets keep their saved settings. The DSP and output level are unchanged
+at the same knob positions. Community ID `0x60000004` is separate from the
+original test build.
 
 ## References and credits
 

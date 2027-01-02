@@ -1,0 +1,22 @@
+{
+  "id": "0x60000004",
+  "name": "RAT DISTORTION",
+  "lcd_name": "RAT DIST",
+  "version": 1,
+  "category": "DRV",
+  "developer": "Alex Knip",
+  "description": "LM308 distortion inspired by the Pro Co RAT. Turn DISTORTION up for a sustained, fuzz-like sound. Turn FILTER clockwise to roll off treble. LEVEL sets the effect volume and DRY MIX adds the original stereo input.",
+  "project": "https://github.com/alexknip-volgastimme/COMPUTE-community/tree/main/effects/rat-distortion",
+  "license": "GPL-3.0-only",
+  "abi_minor": 6,
+  "audio_headroom": true,
+  "sample_rate": 48000,
+  "state_bytes": 224,
+  "latency_frames": 3,
+  "parameters": [
+    {"name":"DISTORTION", "bits":8, "min":0, "max":100, "default":50, "step":1},
+    {"name":"FILTER", "bits":8, "min":0, "max":100, "default":50, "step":1},
+    {"name":"LEVEL", "bits":8, "min":0, "max":100, "default":50, "step":1},
+    {"name":"DRY MIX", "bits":8, "min":0, "max":200, "default":0, "step":1}
+  ]
+}

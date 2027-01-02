@@ -1,0 +1,16 @@
+{
+  "version": 4,
+  "primary": ["DISTORTION", "FILTER", "LEVEL", "DRY MIX"],
+  "controls": {
+    "DISTORTION": {"widget":"slider"},
+    "FILTER": {"widget":"slider"},
+    "LEVEL": {"widget":"slider"},
+    "DRY MIX": {"widget":"slider"}
+  },
+  "editor": {
+    "columns": 1,
+    "blocks": [
+      {"title":"RAT DISTORTION", "accent":2, "rows":[["DISTORTION"],["FILTER"],["LEVEL"],["DRY MIX"]]}
+    ]
+  }
+}
